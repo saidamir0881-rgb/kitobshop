@@ -1,5 +1,9 @@
 # KitobShop — test-first mashqi
 
+![CI status](https://github.com/saidamir0881-rgb/kitobshop/actions/workflows/ci.yml/badge.svg?branch=main)
+
+GitHub Actions pipeline: install → test → lint → build. [Runlar tarixi](https://github.com/saidamir0881-rgb/kitobshop/actions/workflows/ci.yml).
+
 KitobShop buyurtmasi uchun kichik chegirma hisoblagichi. Python 3 kerak.
 
 ## Ishga tushirish
@@ -15,6 +19,15 @@ python -m unittest -v
 | 1. Chegirma testi yozildi | `test_kitobshop.py`, `test_applies_discount_to_subtotal` | 100 000 so'mdan 15% chegirma = 85 000 | Dastlab `kitobshop` moduli mavjud emasligi sabab import xatosi | Qizil, kutilgan |
 | 2. Hisoblagich qo'shildi | `kitobshop.py`, 4–10-qator | Chegirma summasini ayirish | Test 85 000 natija berdi | Yashil |
 | 3. Qo'shimcha tekshiruvlar | `test_kitobshop.py`, 10–17-qator | 0% o'zgarmaydi; 100% dan yuqori chegirma rad etiladi | Ikkala test o'tdi | Yashil |
+
+## CI jurnali
+
+| Commit | O'zgarish | Kutilgan | Holat |
+|---|---|---|---|
+| `11b3614` | Workflow qo'shildi; `kitobshop.py` ichiga ishlatilmagan `unused_marker` o'zgaruvchisi ataylab kiritildi | Install va test o'tadi, lint ishlatilmagan o'zgaruvchi xatosida to'xtaydi, build bajarilmaydi | GitHub Actions natijasini Actions sahifasida tekshiring |
+| Keyingi commit | `unused_marker` olib tashlanadi | Install → test → lint → build hammasi o'tadi | Run linki Actions sahifasida ko'rinadi |
+
+Qizil va yashil run natijalari GitHub Actions sahifasida saqlanadi. Yashil run chiqqach, uning aniq linkini yuqoridagi jurnalga qo'shing.
 
 ## Copilot so'rovi va qaror
 
