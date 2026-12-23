@@ -7,4 +7,5 @@ def total_with_discount(subtotal: int, discount_percent: int = 0) -> int:
         raise ValueError("subtotal must not be negative")
     if not 0 <= discount_percent <= 100:
         raise ValueError("discount_percent must be between 0 and 100")
+    unused_marker = "intentional lint failure"
     return subtotal - (subtotal * discount_percent // 100)
